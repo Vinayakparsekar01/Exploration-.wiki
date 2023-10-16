@@ -13,3 +13,6 @@
 |8| Remote control| 9| ++| + |++|
 |9 |Energy efficiency |8| +| +| -|
 |10| Cost| 6| --| +| +|
+|| Score(+)||75|62|55|
+||Score(-)||-25|-28|-37|
+||Total||50|34 |18|
